@@ -1,5 +1,5 @@
 import numpy as np
-import urllib
+import urllib.request
 
 
 
